@@ -1,4 +1,4 @@
-public class  Parkering {
+public abstract class Parkering {
     private static int antalParkeringar = 0;
 
     private final String regnr;
@@ -15,4 +15,6 @@ public class  Parkering {
     public double getTimtaxa() { return timtaxa; }
     public int getTimmar() { return timmar; }
     public static int getAntalParkeringar() { return antalParkeringar; }
+
+    public abstract void skrivUtPlats();
 }
