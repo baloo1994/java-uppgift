@@ -24,9 +24,6 @@ public abstract class Parkering {
         }
     }
 
-    public double beraknaPris() {
-        return timmar * timtaxa;
-    }
 
     public void skrivPrislista() {
         for (int tim = 1; tim <= 3; tim++) {
