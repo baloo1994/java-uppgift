@@ -28,5 +28,11 @@ public abstract class Parkering {
         return timmar * timtaxa;
     }
 
+    public void skrivPrislista() {
+        for (int tim = 1; tim <= 3; tim++) {
+            System.out.println(tim + " tim för " + regnr + ": " + (tim * timtaxa) + " kr");
+        }
+    }
+
     public abstract void skrivUtPlats();
 }
