@@ -16,5 +16,17 @@ public abstract class Parkering {
     public int getTimmar() { return timmar; }
     public static int getAntalParkeringar() { return antalParkeringar; }
 
+    public void setTimmar(int timmar) {
+        if (timmar > 0)  {
+            this.timmar = timmar;
+        } else {
+            System.out.println("Kan inte sätta antalet timmar till " + timmar + ".");
+        }
+    }
+
+    public double beraknaPris() {
+        return timmar * timtaxa;
+    }
+
     public abstract void skrivUtPlats();
 }
