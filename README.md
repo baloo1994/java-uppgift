@@ -20,7 +20,9 @@ Använde studiematerialet i kombination med Claude. Claude skapade en mängd öv
 
 ## 4. Ny sort?
 Jag lade till två rader i Main:
+```
 Elbil el = new Elbil("EL1234");
 visaPlats(el);
+```
 
 visaPlats tar emot en Parkering, inte en Bil eller Motorcykel. Elbil är också en Parkering eftersom den har extends Parkering i klasshuvudet. Varje sort har sin egen skrivUtPlats() så när metoden anropas körs elbilens version automatiskt. 
